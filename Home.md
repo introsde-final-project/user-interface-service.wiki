@@ -1,6 +1,6 @@
 # User Interface Service
 
-User Interface Service is the user facing application. In fact, it interacts with the user. This service is implemented in REST. It inputs the user choice and obtains respective data from Business Logic Service and Process Centric Service in `JSON`.
+User Interface Service is the user facing application. In fact, it interacts with the user. This service is implemented with [RESTful APIs](https://github.com/introsde-final-project/user-interface-service/wiki/Supported-APIs). It inputs the user choice and obtains respective data from Business Logic Service and Process Centric Service in `JSON`.
 
 #### Structure
 
