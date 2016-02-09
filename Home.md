@@ -48,6 +48,14 @@ It is a low-level mechanism to package. It compiles and archives source code int
 
 Contains description of the dependencies of a module, its published artifacts and its configurations.
 
+*test.log*
+
+Contains Sample Response of some API Requests.
+
+*Report.pdf*
+
+Contains overall report of the application.
+
 #### Program Execution
 
 To Execute:
